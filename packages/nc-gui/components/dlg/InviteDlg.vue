@@ -641,8 +641,10 @@ const onTeamChange = async (_teamIds: RawValueType) => {
                 @keydown.enter="onInputEnter"
                 @paste.prevent="onPaste"
                 @input="
-                  hasUserInteracted = true
-                  warningMsg = null
+                  () => {
+                    hasUserInteracted = true
+                    warningMsg = null
+                  }
                 "
               />
             </div>
